@@ -65,7 +65,7 @@ To put photos on a frame by sharing them, without copying album IDs, turn on **S
 This suits an Immich account made just for the frame: connect it with **Connect Immich**, turn the option on, and share albums with that account in Immich.
 
 - An account with albums shared with it shows those albums, plus anything else you set on the **Admin** interface, and no longer its whole library.
-- The shared albums appear in the account's **Albums** list on the **Admin** interface. Leave them there; an ID you remove comes back, and turning the option off removes them.
+- The shared albums appear in the account's **Albums** list on the **Admin** interface. Leave them there; an ID you remove comes back, and turning the option off removes the ones it added.
 - An album the account owns is not included. Add its ID to **Albums** yourself.
 
 ### More than one slideshow

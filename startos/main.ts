@@ -348,7 +348,10 @@ export const main = sdk.setupMain(async ({ effects }) =>
                 account.albums = wanted
                 changed = true
               }
-              if (shared.length) next[c.immichUserId] = shared
+              const added = shared.filter(
+                (a) => before.includes(a) || !albums.includes(a),
+              )
+              if (added.length) next[c.immichUserId] = added
               count += shared.length
             }
             if (changed)
